@@ -1,0 +1,93 @@
+# FILE 01 - TOÀN BỘ PROMPT ĐÃ SỬ DỤNG
+Bài tập: Phân tích yêu cầu nghiệp vụ mở tài khoản ngân hàng trực tuyến eKYC bằng Prompt
+
+## Prompt 01 - Thiết lập vai trò Senior Business Analyst
+Bạn hãy đóng vai một Senior Business Analyst có 10 năm kinh nghiệm trong lĩnh vực FinTech/Ngân hàng số. 
+Nhiệm vụ của bạn là phân tích bài toán nghiệp vụ mở tài khoản ngân hàng trực tuyến bằng eKYC cho ABC Bank.
+
+Bối cảnh:
+ABC Bank muốn số hóa hoàn toàn quy trình mở tài khoản/thẻ. Khách hàng có thể mở tài khoản qua ứng dụng mobile mà không cần ra quầy.
+Luồng cơ bản:
+Khách hàng tải app -> Đăng ký thông tin cơ bản -> Chụp ảnh 2 mặt CCCD -> Quét khuôn mặt/Liveness check -> Hệ thống đối chiếu dữ liệu -> Cấp số tài khoản tự động nếu hợp lệ.
+Mục tiêu cốt lõi: Zero manual operation, giảm tối đa sự can thiệp của giao dịch viên.
+
+Hãy phân tích tổng quan bài toán, xác định phạm vi hệ thống, mục tiêu nghiệp vụ và các bên liên quan chính.
+
+## Prompt 02 - Phân tích Actors và Business Flow
+Dựa trên bối cảnh eKYC của ABC Bank, hãy phân tích:
+1. Actors tham gia hệ thống.
+2. Vai trò/trách nhiệm của từng actor.
+3. Business Flow chi tiết từng bước từ khi khách hàng tải app đến khi tài khoản được cấp tự động.
+4. Các nhánh ngoại lệ có thể xảy ra trong quá trình eKYC.
+
+Trình bày kết quả rõ ràng dưới dạng bảng và danh sách đánh số.
+
+## Prompt 03 - Phân tích Functional Requirements
+Với vai trò Senior Business Analyst, hãy bóc tách các Functional Requirements cho hệ thống mở tài khoản ngân hàng trực tuyến bằng eKYC.
+
+Yêu cầu:
+- Mỗi yêu cầu có mã FR riêng.
+- Mỗi yêu cầu gồm: tên chức năng, mô tả, actor chính, điều kiện đầu vào, kết quả đầu ra.
+- Bao phủ các nhóm chức năng: đăng ký, xác thực số điện thoại/email, OCR CCCD, kiểm tra khuôn mặt, đối chiếu dữ liệu, phê duyệt tự động, cấp tài khoản, thông báo kết quả, lưu vết giao dịch.
+
+## Prompt 04 - Phân tích Non-Functional Requirements
+Hãy xác định các Non-Functional Requirements cho hệ thống eKYC của ABC Bank.
+
+Cần bao gồm:
+- Bảo mật.
+- Hiệu năng.
+- Tính sẵn sàng.
+- Khả năng mở rộng.
+- Tính dễ sử dụng.
+- Khả năng tích hợp.
+- Tuân thủ pháp lý.
+- Khả năng giám sát/logging.
+- Bảo vệ dữ liệu cá nhân.
+
+Mỗi yêu cầu cần có mã NFR, mô tả và tiêu chí đo lường cụ thể.
+
+## Prompt 05 - Assumptions & Business Rules
+Dựa trên bài toán eKYC của ABC Bank, hãy liệt kê:
+1. Các Assumptions/Giả định.
+2. Các Business Rules/Quy tắc nghiệp vụ.
+
+Yêu cầu:
+- Business Rules phải có mã BR.
+- Bao gồm quy tắc về độ tuổi, giấy tờ hợp lệ, trùng lặp thông tin, chất lượng ảnh, liveness check, đối chiếu CCCD và cấp tài khoản tự động.
+- Nêu rõ trường hợp nào bị từ chối, trường hợp nào cần xử lý lại.
+
+## Prompt 06 - Tạo User Stories
+Dựa trên toàn bộ phân tích trên, hãy tạo danh sách User Stories cho hệ thống eKYC.
+
+Yêu cầu:
+- Theo chuẩn: As a [actor], I want to [goal], so that [benefit].
+- Có mã US.
+- Mỗi user story có Acceptance Criteria dạng Given/When/Then.
+- Bao phủ các chức năng chính của khách hàng, hệ thống, admin vận hành và hệ thống tích hợp bên thứ ba.
+
+## Prompt 07 - Tạo Use Cases
+Dựa trên phân tích nghiệp vụ và user stories, hãy tạo danh sách Use Case cho hệ thống mở tài khoản trực tuyến eKYC.
+
+Yêu cầu:
+- Mỗi Use Case có mã UC.
+- Gồm: tên use case, actor chính, mục tiêu, tiền điều kiện, luồng chính, luồng thay thế/ngoại lệ, hậu điều kiện.
+- Bao phủ các use case quan trọng: đăng ký, xác thực OTP, chụp CCCD, OCR, liveness check, đối chiếu dữ liệu, cấp tài khoản, thông báo kết quả.
+
+## Prompt 08 - Tổng hợp thành tài liệu phân tích nghiệp vụ
+Hãy tổng hợp toàn bộ kết quả thành một tài liệu Business Analysis hoàn chỉnh cho dự án eKYC của ABC Bank.
+
+Cấu trúc tài liệu:
+1. Giới thiệu dự án.
+2. Mục tiêu nghiệp vụ.
+3. Phạm vi hệ thống.
+4. Actors.
+5. Business Flow.
+6. Functional Requirements.
+7. Non-Functional Requirements.
+8. Assumptions.
+9. Business Rules.
+10. User Stories.
+11. Use Cases.
+12. Kết luận.
+
+Trình bày chuyên nghiệp, rõ ràng, có bảng biểu, phù hợp để nộp bài.
